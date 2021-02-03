@@ -1,3 +1,3 @@
 # Check API developer documentation
 
-- [Useful snippets](Useful-snippets)
+https://github.com/meedan/check/wiki
